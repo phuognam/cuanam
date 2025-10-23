@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\btaplab4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\views\\shared\\_adminsidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\views\\shared\\_adminsidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\views\\shared\\_adminfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\views\\shared\\_adminfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\views\\shared\\_adminheader.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\views\\shared\\_adminheader.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\views\\admin\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\views\\admin\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|c:\\users\\admin\\source\\repos\\btaplab4\\btaplab4\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DBC7CB5-3000-401C-8C4F-5EF8D872DB37}|btaplab4\\btaplab4.fsproj|solutionrelative:btaplab4\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "btaplab4\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "btaplab4\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T09:26:32.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_AdminFooter.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Shared\\_AdminFooter.cshtml",
+              "RelativeDocumentMoniker": "btaplab4\\Views\\Shared\\_AdminFooter.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Shared\\_AdminFooter.cshtml",
+              "RelativeToolTip": "btaplab4\\Views\\Shared\\_AdminFooter.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T08:16:42.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_AdminSidebar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Shared\\_AdminSidebar.cshtml",
+              "RelativeDocumentMoniker": "btaplab4\\Views\\Shared\\_AdminSidebar.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Shared\\_AdminSidebar.cshtml",
+              "RelativeToolTip": "btaplab4\\Views\\Shared\\_AdminSidebar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T08:15:40.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_AdminHeader.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Shared\\_AdminHeader.cshtml",
+              "RelativeDocumentMoniker": "btaplab4\\Views\\Shared\\_AdminHeader.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Shared\\_AdminHeader.cshtml",
+              "RelativeToolTip": "btaplab4\\Views\\Shared\\_AdminHeader.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T08:14:52.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "btaplab4\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "btaplab4\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T08:19:06.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "btaplab4\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "btaplab4\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T08:04:59.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Admin\\Product.cshtml",
+              "RelativeDocumentMoniker": "btaplab4\\Views\\Admin\\Product.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Admin\\Product.cshtml",
+              "RelativeToolTip": "btaplab4\\Views\\Admin\\Product.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T08:24:52.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "btaplab4\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "btaplab4\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T08:23:24.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "btaplab4\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "btaplab4\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T09:15:48.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "btaplab4\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\btaplab4\\btaplab4\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "btaplab4\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T09:16:30.26Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
